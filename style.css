@@ -1,0 +1,249 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    /* colors */
+
+    /* primary */
+
+    --purple-50: hsl(260, 100%, 95%);
+    --purple-300: hsl(264, 82%, 80%);
+    --purple-500: hsl(263, 55%, 52%);
+
+    /* neutral */
+
+    --white: hsl(0, 0%, 100%);
+    --grey-100: hsl(214, 17%, 92%);
+    --grey-200: hsl(0, 0%, 81%);
+    --grey-400: hsl(224, 10%, 45%);
+    --grey-500: hsl(217, 19%, 35%);
+    --dark-blue: hsl(219, 29%, 14%);
+    --black: hsl(0, 0%, 7%);
+}
+
+html{
+    font-size: 14px;
+}
+
+
+
+
+h1,
+h2,
+h3,
+p {
+    color: rgb(255, 255, 255);
+    font-family: "Barlow Semi Condensed", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    text-shadow: 0.5px 0.5px 1px rgba(0, 0, 0, 0.3);
+}
+
+
+
+
+
+
+
+
+
+.text-color-black {
+    color: var(--black);
+}
+
+.text-color-white {
+    color: var(--white);
+}
+
+.text-color-grey-100{
+    color: var(--grey-100);
+}
+
+.text-color-grey-200{
+    color: var(--grey-200);
+}
+
+.text-color-grey-400{
+    color: var(--grey-400);
+}
+
+.text-color-grey-500{
+    color: var(--grey-500);
+}
+
+
+.text-color-light-purple{
+color: var(--purple-50);
+}
+
+body {
+    background-color: var(--grey-100);
+}
+
+
+
+h2{
+    font-size: 1.8rem;
+}
+
+p{
+    font-size: 1.3rem;
+    font-weight: 400;
+    letter-spacing: 0.1px;
+}
+
+
+
+
+.background-color-jonathan {
+    background-color: var(--grey-500);
+}
+
+.background-color-jeanette {
+    background-color: var(--white);
+}
+
+.background-color-patrick {
+    background-color: var(--black);
+}
+
+.background-color-kira {
+    background-color: var(--white);
+}
+
+.background-color-daniel {
+    background-color: var(--purple-500);
+    background-image: url(images/bg-pattern-quotation.svg);
+    background-repeat: no-repeat;
+    background-position: right 40px top 20px;
+    background-size: 100px;
+}
+
+.image-border-light-purple {
+    border: solid 2px var(--purple-300);
+}
+
+.image-border-purple {
+    border: solid 2px var(--purple-500);
+}
+
+
+
+.text-bold {
+    font-weight: 600;
+}
+
+.tagline {
+    padding-top: 20px;
+    padding-bottom: 20px;
+    font-weight: 600;
+}
+.paragraph {
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+.testimonials-container {
+    /* display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: fit-content; */
+}
+
+.testimonials-box {
+}
+
+.user-image {
+    height: 40px;
+    width: 40px;
+    border-radius: 25px;
+}
+
+.user-image-name-box {
+    display: flex;
+    flex-direction: row;
+padding-left: 10px;
+    align-items: center;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    align-self: flex-start;
+}
+
+.user-name-box {
+    padding-left: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+    height: fit-content; */
+}
+
+.grid-container {
+
+    display: grid;
+    margin: 7em;
+
+    /* grid-template-columns: 250px 250px 250px 250px; */
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: auto auto;
+    gap: 2em;
+    justify-content: center;
+
+    grid-template-areas:
+        "box-1 box-1 box-2 box-3"
+        "box-4 box-5 box-5 box-3";
+}
+
+.grid-item {
+    
+
+    border-radius: 8px;
+    padding: 1em;
+    padding-left: 2em;
+    padding-right: 2em;
+
+    box-shadow:
+        0 4px 8px 0 rgba(0, 0, 0, 0.2),
+        0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
+
+
+/* Tablet Sizing Style */
+
+@media (max-width: 56em) {
+    .grid-container {
+        margin: 2em;
+        grid-template-columns: repeat(3, 1fr);
+        grid-template-rows: auto auto;
+
+        grid-template-areas:
+            "box-1 box-1 box-2"
+            "box-3 box-3 box-3"
+            "box-4 box-5 box-5";
+    }
+}
+
+
+/* Phone Sizing Style */
+
+@media (max-width: 42em) {
+    .grid-item {
+    }
+    .grid-container {
+        grid-template-columns: repeat(1, 1fr);
+        grid-template-rows: auto auto;
+        gap: 2em;
+        margin: 2.5em;
+
+        grid-template-areas:
+            "box-1 box-1"
+            "box-2 box-2"
+            "box-3 box-3"
+            "box-4 box-4"
+            "box-5 box-5";
+    }
+}
